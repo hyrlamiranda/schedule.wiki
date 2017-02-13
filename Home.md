@@ -2,9 +2,9 @@
 
 * **30/01** until **11/02** : > A Beginners Quick Start Guide to Python [IN PROCESSING]
 
-* **13/02** until **20/02** : > A Beginners Quick Start Guide to Python [IN PROCESSING]
+* **12/02** until **20/02** : > A Beginners Quick Start Guide to Python [IN PROCESSING]
 
-* **13/02** until **20/02** : > POO [IN PROCESSING]
+* **12/02** until **20/02** : > POO [IN PROCESSING]
 
 * **30/01** until **11/02** : > Git started 
 
