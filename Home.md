@@ -6,7 +6,7 @@
 
 * **12/02** until **26/02** : > OOP [IN PROCESSING]
 
-* **30/01** until **11/02** : > Git started 
+* **26/02** until **06/03** : > Git started 
 
 * **13/02** until **25/02** : 
 
